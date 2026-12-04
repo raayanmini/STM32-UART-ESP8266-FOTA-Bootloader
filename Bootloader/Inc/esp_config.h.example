@@ -1,0 +1,10 @@
+#ifndef ESP_CONFIG_H
+#define ESP_CONFIG_H
+
+/* Copy this file to esp_config.h and set local credentials.
+ * esp_config.h is excluded by .gitignore and must never be committed.
+ */
+#define WIFI_SSID "Nihith"
+#define WIFI_PASS "88888888"
+
+#endif

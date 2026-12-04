@@ -1,0 +1,26 @@
+# Keil generated output
+Bootloader/Objects/
+Bootloader/Listings/
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.htm
+*.lst
+*.crf
+*.dep
+*.o
+*.d
+*.bak
+*.uvguix*
+*.uvoptx
+
+# Local secrets / deployment configuration
+Bootloader/Inc/esp_config.h
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
